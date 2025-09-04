@@ -4,6 +4,7 @@ import lombok.AllArgsConstructor;
 import lombok.EqualsAndHashCode;
 import lombok.Getter;
 
+import java.time.LocalDate;
 import java.util.Date;
 
 @AllArgsConstructor
@@ -13,7 +14,7 @@ public class Student {
     private final int id;
     private final String name;
     private final String lastName;
-    private final Date birthDate;
+    private final LocalDate birthDate;
     private final String email;
     private final String address;
     private final String phone;

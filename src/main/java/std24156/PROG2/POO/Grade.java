@@ -13,8 +13,10 @@ import java.util.List;
 @EqualsAndHashCode
 public class Grade {
     private final double initialGrade;
-    private final List<Grade> grades;
     private final Instant creationDateTime;
     private final String motif;
+    private final List<Course> courses;
+    private final List<Student> students;
+    private final List<Exam> exams;
 
 }
