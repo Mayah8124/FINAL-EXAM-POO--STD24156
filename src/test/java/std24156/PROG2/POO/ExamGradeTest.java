@@ -48,6 +48,6 @@ public class ExamGradeTest {
 
     @Test
     void getExamGrades() {
-        assertEquals(11.2 , Exam.getExamGrade(exam,student , Instant.parse("2025-01-01T08:00:00Z") ))
+        assertEquals(11.2 , Exam.getExamGrade(exam,student , Instant.parse("2025-01-01T08:00:00Z")));
     }
 }

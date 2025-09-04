@@ -20,7 +20,7 @@ public class Exam {
     private final List<Grade> grades;
     private final List<Student> students;
 
-    public Double getExamGrade(Exam exam , Student student , Instant time) {
+    public Double getExamGrade(Exam exam, Student student, Instant time) {
         return grades.stream()
                 .filter(grade -> grade.getCreationDateTime().isBefore(time))
                 .filter(grade -> grade.getStudents().equals(student))
